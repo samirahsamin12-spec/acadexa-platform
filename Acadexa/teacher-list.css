@@ -1,0 +1,753 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            #102d43,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 90% 80%,
+            #24153d,
+            transparent 30%
+        ),
+
+        #060a12;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+    height: 78px;
+
+    padding: 0 6%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    background:
+        rgba(6,10,18,0.88);
+
+    backdrop-filter:
+        blur(18px);
+
+}
+
+
+.brand {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+}
+
+
+.brand span {
+
+    color: #38bdf8;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+
+.nav-links a {
+
+    color: #94a3b8;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    padding: 9px 13px;
+
+    border-radius: 9px;
+
+    transition: 0.25s;
+
+}
+
+
+.nav-links a:hover {
+
+    color: #38bdf8;
+
+    background:
+        rgba(56,189,248,0.08);
+
+}
+
+
+/* =========================
+   PAGE
+========================= */
+
+.teacher-page {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 55px auto 80px;
+
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.page-heading {
+
+    margin-bottom: 35px;
+
+}
+
+
+.page-heading p {
+
+    color: #38bdf8;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+
+}
+
+
+.page-heading h1 {
+
+    font-size: 34px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.page-heading span {
+
+    color: #64748b;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================
+   SEARCH PANEL
+========================= */
+
+.search-panel {
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 1fr 1fr auto;
+
+    align-items: end;
+
+    gap: 12px;
+
+    padding: 20px;
+
+    border-radius: 17px;
+
+    background:
+        rgba(12,19,33,0.9);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    margin-bottom: 35px;
+
+}
+
+
+.search-box,
+.filter-box {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+
+.search-panel label {
+
+    color: #64748b;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+}
+
+
+.search-panel input,
+.search-panel select {
+
+    width: 100%;
+
+    padding: 12px 13px;
+
+    border-radius: 9px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.08);
+
+    outline: none;
+
+    color: #e2e8f0;
+
+    background:
+        rgba(255,255,255,0.035);
+
+    font-family: inherit;
+
+    font-size: 10px;
+
+    transition: 0.25s;
+
+}
+
+
+.search-panel input::placeholder {
+
+    color: #475569;
+
+}
+
+
+.search-panel input:focus,
+.search-panel select:focus {
+
+    border-color:
+        rgba(56,189,248,0.55);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(56,189,248,0.06);
+
+}
+
+
+.search-panel select option {
+
+    background: #0c1321;
+
+    color: white;
+
+}
+
+
+/* Clear */
+
+.clear-button {
+
+    height: 37px;
+
+    padding: 0 15px;
+
+    border-radius: 9px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.08);
+
+    color: #94a3b8;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    cursor: pointer;
+
+    font-size: 9px;
+
+    transition: 0.25s;
+
+}
+
+
+.clear-button:hover {
+
+    color: white;
+
+    border-color:
+        rgba(56,189,248,0.3);
+
+}
+
+
+/* =========================
+   RESULTS HEADER
+========================= */
+
+.results-header {
+
+    margin-bottom: 18px;
+
+}
+
+
+.results-header p {
+
+    color: #38bdf8;
+
+    font-size: 7px;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.results-header h2 {
+
+    font-size: 17px;
+
+}
+
+
+/* =========================
+   TEACHER GRID
+========================= */
+
+.teacher-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+}
+
+
+/* =========================
+   TEACHER CARD
+========================= */
+
+.teacher-card {
+
+    position: relative;
+
+    padding: 22px;
+
+    border-radius: 17px;
+
+    background:
+        rgba(12,19,33,0.88);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s,
+        border-color 0.3s,
+        box-shadow 0.3s;
+
+}
+
+
+.teacher-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #38bdf8,
+            #6366f1
+        );
+
+    opacity: 0;
+
+    transition: 0.3s;
+
+}
+
+
+.teacher-card:hover {
+
+    transform:
+        translateY(-5px);
+
+    border-color:
+        rgba(56,189,248,0.22);
+
+    box-shadow:
+        0 18px 45px
+        rgba(0,0,0,0.3);
+
+}
+
+
+.teacher-card:hover::before {
+
+    opacity: 1;
+
+}
+
+
+/* Card top */
+
+.teacher-top {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 17px;
+
+}
+
+
+.teacher-avatar {
+
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 24px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0ea5e9,
+            #6366f1
+        );
+
+}
+
+
+.teacher-info h3 {
+
+    font-size: 14px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.teacher-info span {
+
+    color: #38bdf8;
+
+    font-size: 9px;
+
+}
+
+
+.available {
+
+    margin-left: auto;
+
+    align-self: flex-start;
+
+    padding: 5px 8px;
+
+    border-radius: 20px;
+
+    color: #22c55e;
+
+    background:
+        rgba(34,197,94,0.08);
+
+    font-size: 7px;
+
+}
+
+
+/* Description */
+
+.teacher-description {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+
+    min-height: 48px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* Details */
+
+.teacher-details {
+
+    display: grid;
+
+    gap: 7px;
+
+    padding: 12px 0;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.06);
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.06);
+
+}
+
+
+.detail {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #94a3b8;
+
+    font-size: 9px;
+
+}
+
+
+.detail span {
+
+    width: 18px;
+
+}
+
+
+/* Bottom */
+
+.teacher-bottom {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+.teacher-method {
+
+    color: #64748b;
+
+    font-size: 8px;
+
+}
+
+
+.view-profile {
+
+    padding: 9px 13px;
+
+    border-radius: 8px;
+
+    color: #03131c;
+
+    background: #38bdf8;
+
+    text-decoration: none;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    transition: 0.25s;
+
+}
+
+
+.view-profile:hover {
+
+    box-shadow:
+        0 8px 20px
+        rgba(56,189,248,0.2);
+
+    transform:
+        translateY(-1px);
+
+}
+
+
+/* =========================
+   NO RESULTS
+========================= */
+
+.no-results {
+
+    display: none;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+}
+
+
+.no-results div {
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.no-results h2 {
+
+    font-size: 18px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.no-results p {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .teacher-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+    .search-panel {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+
+        padding: 0 4%;
+
+    }
+
+    .nav-links {
+
+        display: none;
+
+    }
+
+    .teacher-page {
+
+        width: 94%;
+
+        margin-top: 35px;
+
+    }
+
+    .page-heading h1 {
+
+        font-size: 27px;
+
+    }
+
+    .search-panel {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .teacher-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

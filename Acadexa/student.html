@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <a href="index.html"
+           class="brand">
+
+            🐱
+            <span>Learn</span>Link
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="student.html">
+                Dashboard
+            </a>
+
+            <a href="student-list.html">
+                Students
+            </a>
+
+        </div>
+
+
+        <div class="nav-actions">
+
+            <button
+                id="themeBtn"
+                class="icon-btn">
+
+                🌙
+
+            </button>
+
+            <button
+                id="logoutBtn"
+                class="login-pill">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- DASHBOARD -->
+
+    <main class="dashboard">
+
+
+        <section class="dashboard-header">
+
+            <div>
+
+                <span class="eyebrow">
+                    STUDENT DASHBOARD
+                </span>
+
+                <h1>
+                    Complete your profile
+                </h1>
+
+                <p>
+                    Add your information so other
+                    LearnLink users can find you.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PROFILE FORM -->
+
+        <section class="dashboard-grid">
+
+
+            <div class="dashboard-card">
+
+                <h2>
+                    Student Profile
+                </h2>
+
+                <p class="card-description">
+                    Tell the community about yourself.
+                </p>
+
+
+                <form id="studentForm">
+
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Your full name"
+                        required
+                    >
+
+
+                    <label>
+                        Class / Year
+                    </label>
+
+                    <input
+                        type="text"
+                        id="className"
+                        placeholder="Example: Class 10 / 2nd Year"
+                        required
+                    >
+
+
+                    <label>
+                        Institution
+                    </label>
+
+                    <input
+                        type="text"
+                        id="institution"
+                        placeholder="School / College / University"
+                        required
+                    >
+
+
+                    <label>
+                        Subject Needed
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Example: Mathematics"
+                        required
+                    >
+
+
+                    <label>
+                        Area
+                    </label>
+
+                    <input
+                        type="text"
+                        id="area"
+                        placeholder="Example: Mirpur"
+                        required
+                    >
+
+
+                    <label>
+                        Phone
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="01XXXXXXXXX"
+                        required
+                    >
+
+
+                    <button
+                        type="submit"
+                        class="auth-button">
+
+                        Save Profile
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- PROFILE PREVIEW -->
+
+            <div class="dashboard-card preview-card">
+
+                <span class="feature-icon">
+                    🎓
+                </span>
+
+                <h2>
+                    Your Profile
+                </h2>
+
+                <p class="card-description">
+                    This information will appear
+                    in the Student community.
+                </p>
+
+
+                <div class="profile-preview">
+
+                    <div class="big-avatar"
+                         id="previewAvatar">
+
+                        ?
+
+                    </div>
+
+
+                    <h3 id="previewName">
+                        Your Name
+                    </h3>
+
+
+                    <p id="previewInstitution">
+                        Your Institution
+                    </p>
+
+
+                    <div class="preview-info">
+
+                        <div>
+
+                            <span>
+                                Class
+                            </span>
+
+                            <strong id="previewClass">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Subject
+                            </span>
+
+                            <strong id="previewSubject">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Area
+                            </span>
+
+                            <strong id="previewArea">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+
+    <script src="app.js"></script>
+
+    <script src="student.js"></script>
+
+</body>
+
+</html>

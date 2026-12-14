@@ -1,0 +1,1948 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    font-family: "Inter", Arial, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 15% 10%,
+            rgba(56, 189, 248, 0.11),
+            transparent 28%
+        ),
+
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(139, 92, 246, 0.12),
+            transparent 28%
+        ),
+
+        #070b14;
+
+    color: #f8fafc;
+
+    min-height: 100vh;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+
+}
+
+.logo {
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 90px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    line-height: 1;
+
+    color: rgb(16, 108, 124);
+
+    text-decoration: none;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+    position: relative;
+    top: 8px;
+
+    white-space: nowrap;
+    transform: translateY(5px);
+    transition: 0.3s ease;
+}
+.cat-icon {
+    font-size: 100px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+
+.logo:hover {
+    transform: scale(1.03);
+}
+
+
+/* Background grid */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image:
+
+        linear-gradient(
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            black,
+            transparent 80%
+        );
+
+    z-index: -1;
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+
+   NAVBAR
+
+
+.navbar {
+
+    height: 6em;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 6%;
+
+    position: sticky;
+
+    top: 0px;
+
+    z-index: 100;
+
+    background:
+        rgba(17, 25, 44, 0.72);
+
+    backdrop-filter: blur(18px);
+
+    border-bottom:
+        1px solid
+        rgba(148, 163, 184, 0.16);
+
+
+}
+.navbar {
+    min-height: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 18px 55px;
+}
+
+/* Logo */
+
+.brand {
+
+   .brand {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    color: white;
+    text-decoration: none;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    white-space: nowrap;
+
+    line-height: 1;
+}
+}
+
+
+
+
+.brand span {
+
+    color: #38bdf8;
+
+}
+
+
+/* Navigation links */
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 24px;
+
+}
+
+
+.nav-links a {
+
+    color: #94a3b8;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition:
+        color 0.2s ease;
+
+}
+
+
+.nav-links a:hover {
+
+    color: #ffffff;
+
+}
+
+
+/* Navbar right side */
+
+.nav-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+
+/* Dark mode button */
+
+.icon-btn {
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 12px;
+
+    border:
+        1px solid
+        rgba(148, 163, 184, 0.16);
+
+    background:
+        rgba(255,255,255,0.05);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+.icon-btn:hover {
+
+    transform:
+        translateY(-2px);
+
+    border-color:
+        rgba(56,189,248,0.5);
+
+}
+
+
+/* Login */
+
+.login-pill {
+
+    padding:
+        10px 14px;
+
+    border-radius:
+        10px;
+
+    color:
+        #cbd5e1;
+
+    font-size:
+        13px;
+
+    font-weight:
+        600;
+
+}
+
+
+.login-pill:hover {
+
+    color:
+        #ffffff;
+
+}
+
+
+/* Register */
+
+.register-pill {
+
+    padding:
+        10px 16px;
+
+    border-radius:
+        10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #38bdf8,
+            #0ea5e9
+        );
+
+    color:
+        #03111a;
+
+    font-size:
+        13px;
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    max-width:
+        1200px;
+
+    margin:
+        auto;
+
+    min-height:
+        650px;
+
+    padding:
+        90px 6%;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1.1fr 0.9fr;
+
+    align-items:
+        center;
+
+    gap:
+        60px;
+
+}
+
+
+/* Small title */
+
+.eyebrow {
+
+    display:
+        inline-block;
+
+    color:
+        #38bdf8;
+
+    font-size:
+        11px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        2px;
+
+    margin-bottom:
+        14px;
+
+}
+
+
+/* Main heading */
+
+.hero h1 {
+
+    font-family:
+        "Space Grotesk",
+        sans-serif;
+
+    font-size:
+        clamp(45px, 6vw, 78px);
+
+    line-height:
+        1.02;
+
+    letter-spacing:
+        -3px;
+
+    max-width:
+        750px;
+
+}
+
+
+/* Gradient heading */
+
+.hero h1 span {
+
+    background:
+        linear-gradient(
+            90deg,
+            #38bdf8,
+            #8b5cf6
+        );
+
+    -webkit-background-clip:
+        text;
+
+    background-clip:
+        text;
+
+    color:
+        transparent;
+
+}
+
+
+/* Hero paragraph */
+
+.hero p {
+
+    color:
+        #94a3b8;
+
+    font-size:
+        17px;
+
+    line-height:
+        1.8;
+
+    max-width:
+        650px;
+
+    margin:
+        25px 0;
+
+}
+
+
+/* Hero buttons */
+
+.hero-buttons {
+
+    display:
+        flex;
+
+    gap:
+        12px;
+
+    flex-wrap:
+        wrap;
+
+}
+
+
+/* General buttons */
+
+.btn {
+
+    display:
+        inline-flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.16);
+
+    padding:
+        12px 18px;
+
+    border-radius:
+        12px;
+
+    font-weight:
+        700;
+
+    font-size:
+        14px;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+/* Primary */
+
+.btn.primary {
+
+    background:
+        linear-gradient(
+            135deg,
+            #38bdf8,
+            #0ea5e9
+        );
+
+    color:
+        #03111a;
+
+    border:
+        none;
+
+}
+
+
+.btn.primary:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(56,189,248,0.25);
+
+}
+
+
+/* Ghost */
+
+.btn.ghost {
+
+    background:
+        rgba(255,255,255,0.04);
+
+    color:
+        #f8fafc;
+
+}
+
+
+.btn.ghost:hover {
+
+    border-color:
+        rgba(56,189,248,0.4);
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+/* Hero points */
+
+.hero-points {
+
+    display:
+        flex;
+
+    gap:
+        18px;
+
+    flex-wrap:
+        wrap;
+
+    margin-top:
+        25px;
+
+    color:
+        #a7f3d0;
+
+    font-size:
+        12px;
+
+}
+
+
+/* =========================
+   HERO RIGHT PANEL
+========================= */
+
+.hero-panel {
+
+    position:
+        relative;
+
+    min-height:
+        420px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+}
+
+
+/* Glow orb */
+
+.orb {
+
+    position:
+        absolute;
+
+    width:
+        300px;
+
+    height:
+        300px;
+
+    border-radius:
+        50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #38bdf8,
+            #8b5cf6
+        );
+
+    filter:
+        blur(45px);
+
+    opacity:
+        0.3;
+
+    animation:
+        floatOrb 5s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* Floating glass window */
+
+.mini-window {
+
+    position:
+        relative;
+
+    width:
+        min(430px, 100%);
+
+    padding:
+        20px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.12);
+
+    background:
+        rgba(10,16,28,0.78);
+
+    backdrop-filter:
+        blur(20px);
+
+    border-radius:
+        24px;
+
+    box-shadow:
+        0 24px 70px
+        rgba(0,0,0,0.35);
+
+    animation:
+        floatingWindow 5s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* Window top */
+
+.window-top {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        6px;
+
+    color:
+        #64748b;
+
+    margin-bottom:
+        24px;
+
+}
+
+
+.window-top span {
+
+    width:
+        8px;
+
+    height:
+        8px;
+
+    border-radius:
+        50%;
+
+    background:
+        #334155;
+
+}
+
+
+.window-top b {
+
+    margin-left:
+        auto;
+
+    font-size:
+        12px;
+
+}
+
+
+/* Profile row */
+
+.profile-row {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        44px 1fr auto;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    padding:
+        15px 0;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.08);
+
+}
+
+
+.profile-row:last-child {
+
+    border:
+        none;
+
+}
+
+
+.profile-row small {
+
+    display:
+        block;
+
+    color:
+        #64748b;
+
+    font-size:
+        11px;
+
+    margin-top:
+        4px;
+
+}
+
+
+.profile-row > strong {
+
+    color:
+        #38bdf8;
+
+    font-size:
+        12px;
+
+}
+
+
+/* Avatar */
+
+.avatar {
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    border-radius:
+        14px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    background:
+        rgba(56,189,248,0.15);
+
+    color:
+        #38bdf8;
+
+    font-weight:
+        800;
+
+}
+
+
+.avatar.purple {
+
+    background:
+        rgba(139,92,246,0.16);
+
+    color:
+        #c4b5fd;
+
+}
+
+
+.avatar.green {
+
+    background:
+        rgba(34,197,94,0.14);
+
+    color:
+        #86efac;
+
+}
+
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats {
+
+    max-width:
+        1100px;
+
+    margin:
+        auto;
+
+    padding:
+        0 6% 90px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap:
+        14px;
+
+}
+
+
+.stats > div {
+
+    padding:
+        25px;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.16);
+
+    background:
+        rgba(16,24,40,0.72);
+
+    border-radius:
+        18px;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+.stats > div:hover {
+
+    transform:
+        translateY(-5px);
+
+    border-color:
+        rgba(56,189,248,0.3);
+
+}
+
+
+.stats strong {
+
+    display:
+        block;
+
+    font-family:
+        "Space Grotesk";
+
+    font-size:
+        30px;
+
+}
+
+
+.stats span {
+
+    color:
+        #94a3b8;
+
+    font-size:
+        12px;
+
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+
+    max-width:
+        1200px;
+
+    margin:
+        auto;
+
+    padding:
+        80px 6%;
+
+}
+
+
+.section-head {
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.section h2 {
+
+    font-family:
+        "Space Grotesk";
+
+    font-size:
+        38px;
+
+    letter-spacing:
+        -1.5px;
+
+}
+
+
+/* =========================
+   FEATURE CARDS
+========================= */
+
+.feature-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap:
+        18px;
+
+}
+
+
+.feature-card {
+
+    padding:
+        30px;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.16);
+
+    background:
+        rgba(16,24,40,0.72);
+
+    backdrop-filter:
+        blur(18px);
+
+    border-radius:
+        22px;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+.feature-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    border-color:
+        rgba(56,189,248,0.35);
+
+    box-shadow:
+        0 20px 50px
+        rgba(0,0,0,0.25);
+
+}
+
+
+.feature-icon {
+
+    font-size:
+        30px;
+
+}
+
+
+.feature-card h3 {
+
+    font-family:
+        "Space Grotesk";
+
+    font-size:
+        23px;
+
+    margin:
+        18px 0 8px;
+
+}
+
+
+.feature-card p {
+
+    color:
+        #94a3b8;
+
+    line-height:
+        1.7;
+
+    font-size:
+        14px;
+
+}
+
+
+.card-link {
+
+    display:
+        inline-block;
+
+    color:
+        #38bdf8;
+
+    font-size:
+        13px;
+
+    font-weight:
+        700;
+
+    margin-top:
+        20px;
+
+}
+
+
+/* =========================
+   HOW IT WORKS
+========================= */
+
+.steps {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap:
+        18px;
+
+}
+
+
+.steps > div {
+
+    padding:
+        30px;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.16);
+
+    background:
+        rgba(16,24,40,0.72);
+
+    border-radius:
+        22px;
+
+}
+
+
+.steps b {
+
+    color:
+        #38bdf8;
+
+    font-family:
+        "Space Grotesk";
+
+}
+
+
+.steps h3 {
+
+    margin:
+        22px 0 8px;
+
+    font-family:
+        "Space Grotesk";
+
+}
+
+
+.steps p {
+
+    color:
+        #94a3b8;
+
+    line-height:
+        1.7;
+
+    font-size:
+        14px;
+
+}
+
+
+.how {
+
+    padding-bottom:
+        120px;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    border-top:
+        1px solid
+        rgba(148,163,184,0.16);
+
+    padding:
+        35px 6%;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    color:
+        #94a3b8;
+
+}
+
+
+footer b {
+
+    color:
+        #ffffff;
+
+    margin-right:
+        12px;
+
+}
+
+
+footer small {
+
+    font-size:
+        11px;
+
+}
+
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light {
+
+    background:
+        #f5f7fb;
+
+    color:
+        #0f172a;
+
+}
+
+
+body.light .navbar {
+
+    background:
+        rgba(255,255,255,0.82);
+
+}
+
+
+body.light .nav-links a {
+
+    color:
+        #64748b;
+
+}
+
+
+body.light .nav-links a:hover {
+
+    color:
+        #0f172a;
+
+}
+
+
+body.light .stats > div,
+body.light .feature-card,
+body.light .steps > div {
+
+    background:
+        rgba(255,255,255,0.85);
+
+    border-color:
+        rgba(15,23,42,0.1);
+
+}
+
+
+body.light .feature-card p,
+body.light .steps p,
+body.light .hero p,
+body.light .stats span {
+
+    color:
+        #64748b;
+
+}
+
+
+body.light .mini-window {
+
+    background:
+        rgba(255,255,255,0.85);
+
+    color:
+        #0f172a;
+
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes floatOrb {
+
+    0% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-18px);
+    }
+
+    100% {
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+@keyframes floatingWindow {
+
+    0% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-12px);
+    }
+
+    100% {
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+
+        gap:
+            12px;
+
+    }
+
+
+    .hero {
+
+        grid-template-columns:
+            1fr;
+
+        text-align:
+            center;
+
+        padding-top:
+            60px;
+
+    }
+
+
+    .hero p {
+
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+
+    }
+
+
+    .hero-points {
+
+        justify-content:
+            center;
+
+    }
+
+
+    .hero-panel {
+
+        min-height:
+            330px;
+
+    }
+
+
+    .stats,
+    .feature-grid,
+    .steps {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+
+        padding:
+            0 18px;
+
+    }
+
+
+    .brand {
+
+        font-size:
+            21px;
+
+    }
+
+
+    .nav-links {
+
+        display:
+            none;
+
+    }
+
+
+    .login-pill {
+
+        display:
+            none;
+
+    }
+
+
+    .hero {
+
+        padding:
+            55px 20px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size:
+            45px;
+
+        letter-spacing:
+            -2px;
+
+    }
+
+
+    .section {
+
+        padding-left:
+            20px;
+
+        padding-right:
+            20px;
+
+    }
+
+
+    .stats {
+
+        padding-left:
+            20px;
+
+        padding-right:
+            20px;
+
+    }
+
+
+    .stats,
+    .feature-grid,
+    .steps {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    footer {
+
+        flex-direction:
+            column;
+
+        gap:
+            12px;
+
+    }
+
+}
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 70px 6% 100px;
+
+}
+
+
+.dashboard-header {
+
+    margin-bottom: 35px;
+
+}
+
+
+.dashboard-header h1 {
+
+    font-family:
+        "Space Grotesk";
+
+    font-size: 42px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.dashboard-header p {
+
+    color: #94a3b8;
+
+    line-height: 1.7;
+
+}
+
+
+.dashboard-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1.1fr 0.9fr;
+
+    gap: 20px;
+
+}
+
+
+.dashboard-card {
+
+    padding: 30px;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.16);
+
+    background:
+        rgba(16,24,40,0.75);
+
+    backdrop-filter:
+        blur(18px);
+
+    border-radius: 22px;
+
+}
+
+
+.dashboard-card h2 {
+
+    font-family:
+        "Space Grotesk";
+
+    margin-bottom: 8px;
+
+}
+
+
+.card-description {
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.dashboard-card label {
+
+    display: block;
+
+    color: #cbd5e1;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin:
+        15px 0 7px;
+
+}
+
+
+.dashboard-card input {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border-radius: 10px;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.18);
+
+    background:
+        rgba(255,255,255,0.04);
+
+    color: white;
+
+    outline: none;
+
+}
+
+
+.dashboard-card input:focus {
+
+    border-color:
+        #38bdf8;
+
+}
+
+
+/* Profile Preview */
+
+.preview-card {
+
+    min-height: 500px;
+
+}
+
+
+.profile-preview {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+
+.big-avatar {
+
+    width: 85px;
+
+    height: 85px;
+
+    margin: auto;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #38bdf8,
+            #8b5cf6
+        );
+
+    color: white;
+
+    font-family:
+        "Space Grotesk";
+
+    font-size: 32px;
+
+    font-weight: 800;
+
+}
+
+
+.profile-preview h3 {
+
+    font-family:
+        "Space Grotesk";
+
+    font-size: 24px;
+
+    margin-top: 18px;
+
+}
+
+
+.profile-preview > p {
+
+    color: #64748b;
+
+    margin-top: 5px;
+
+}
+
+
+.preview-info {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+
+    margin-top: 30px;
+
+}
+
+
+.preview-info div {
+
+    padding: 15px 8px;
+
+    border-radius: 12px;
+
+    background:
+        rgba(255,255,255,0.04);
+
+}
+
+
+.preview-info span {
+
+    display: block;
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.preview-info strong {
+
+    font-size: 12px;
+
+    color: #e2e8f0;
+
+}
+
+
+/* Light mode */
+
+body.light .dashboard-card {
+
+    background:
+        rgba(255,255,255,0.9);
+
+    border-color:
+        rgba(15,23,42,0.1);
+
+}
+
+
+body.light .dashboard-card label {
+
+    color: #334155;
+
+}
+
+
+body.light .dashboard-card input {
+
+    color: #0f172a;
+
+    background:
+        rgba(15,23,42,0.04);
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .dashboard-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .dashboard-header h1 {
+
+        font-size: 34px;
+
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .dashboard {
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+    }
+
+
+    .dashboard-card {
+
+        padding: 22px;
+
+    }
+
+}
+/* =========================
+   DARK / LIGHT MODE
+========================= */
+
+body {
+    background: #f5f7fb;
+    color: #172033;
+    transition: background 0.4s ease,
+                color 0.4s ease;
+}
+
+
+/* DARK MODE */
+
+body.dark-mode {
+    background: #060a12;
+    color: #ffffff;
+}
+
+
+/* Navbar */
+
+.navbar {
+    transition: 0.4s ease;
+}
+
+body.dark-mode .navbar {
+    background: rgba(6, 10, 18, 0.92);
+}
+
+
+/* Text */
+
+body.dark-mode p {
+    color: #cbd5e1;
+}
+
+
+/* Cards */
+
+.stat-card,
+.card {
+    transition:
+        background 0.4s ease,
+        color 0.4s ease,
+        border 0.4s ease;
+}
+
+body.dark-mode .stat-card,
+body.dark-mode .card {
+
+    background:
+        rgba(15, 23, 42, 0.85);
+
+    color: white;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.08);
+}
+
+
+/* Links */
+
+body.dark-mode a {
+    color: inherit;
+}
+
+
+/* Dark mode button */
+
+#darkModeButton {
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    background: rgba(255,255,255,0.15);
+
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+
+#darkModeButton:hover {
+
+    transform: rotate(15deg) scale(1.08);
+
+    background: rgba(56,189,248,0.25);
+
+}

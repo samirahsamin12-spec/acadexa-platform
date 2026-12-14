@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Exchange Requests | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="exchange-requests.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <a href="index.html"
+           class="brand">
+
+            🐱 Learn<span>Link</span>
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="student-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="skill-list.html">
+                Skill Exchange
+            </a>
+
+            <a href="index.html">
+                Home
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="requests-page">
+
+
+        <!-- HEADER -->
+
+        <section class="page-header">
+
+            <p>
+                LEARNLINK COMMUNITY
+            </p>
+
+            <h1>
+                Exchange Requests
+            </h1>
+
+            <span>
+                Manage skill exchange requests
+                from other learners.
+            </span>
+
+        </section>
+
+
+
+        <!-- REQUEST SUMMARY -->
+
+        <section class="request-summary">
+
+
+            <div class="summary-card">
+
+                <small>
+                    PENDING
+                </small>
+
+                <strong id="pendingCount">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <small>
+                    ACCEPTED
+                </small>
+
+                <strong id="acceptedCount">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <small>
+                    REJECTED
+                </small>
+
+                <strong id="rejectedCount">
+                    0
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- REQUEST LIST -->
+
+        <section
+            id="requestContainer"
+            class="request-container">
+        </section>
+
+
+
+        <!-- EMPTY -->
+
+        <section
+            id="emptyState"
+            class="empty-state">
+
+            <div>
+                📭
+            </div>
+
+            <h2>
+                No exchange requests
+            </h2>
+
+            <p>
+                You don't have any skill exchange
+                requests yet.
+            </p>
+
+            <a href="skill-list.html">
+                Explore Skills
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="exchange-requests.js"></script>
+
+</body>
+
+</html>

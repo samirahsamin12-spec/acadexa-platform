@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LearnLink Chat</title>
+
+    <link rel="stylesheet"
+          href="chat.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+
+            <h1>💬 LearnLink Chat</h1>
+
+            <p>
+                Connect with students and teachers.
+            </p>
+
+        </div>
+
+        <div id="messages">
+
+            <div class="message received">
+                Hello!
+            </div>
+
+            <div class="message sent">
+                Hi, how are you?
+            </div>
+            <div class="bot-box">
+            <input type="text" placeholder="Ask me anything">
+            <button>Send</button>
+</div>
+
+        </div>
+
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type a message">
+
+            <button onclick="sendMessage()">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="chat.js"></script>
+
+</body>
+
+</html>

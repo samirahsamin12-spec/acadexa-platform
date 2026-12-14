@@ -1,0 +1,774 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            #102d43,
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            #24153d,
+            transparent 30%
+        ),
+        #060a12;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 78px;
+
+    padding: 0 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    background:
+        rgba(6,10,18,0.88);
+
+    backdrop-filter: blur(18px);
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.brand span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links a {
+    color: #94a3b8;
+    text-decoration: none;
+
+    font-size: 11px;
+
+    padding: 9px 13px;
+
+    border-radius: 9px;
+
+    transition: 0.25s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+
+    background:
+        rgba(56,189,248,0.08);
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+.profile-wrapper {
+    width: 90%;
+    max-width: 950px;
+
+    margin: 55px auto 80px;
+}
+
+
+/* Heading */
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading p {
+    color: #38bdf8;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+.page-heading h1 {
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+.page-heading span {
+    color: #64748b;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.profile-form {
+    display: grid;
+    gap: 18px;
+}
+
+
+/* Form section */
+
+.form-section {
+    padding: 28px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(12,19,33,0.88);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    box-shadow:
+        0 15px 40px
+        rgba(0,0,0,0.12);
+}
+
+
+/* Section title */
+
+.section-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 25px;
+}
+
+.section-title > span {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    color: #38bdf8;
+
+    background:
+        rgba(56,189,248,0.08);
+
+    font-size: 10px;
+
+    font-weight: 800;
+}
+
+.section-title h2 {
+    font-size: 16px;
+
+    margin-bottom: 4px;
+}
+
+.section-title p {
+    color: #64748b;
+
+    font-size: 9px;
+}
+
+
+/* =========================
+   INPUT GRID
+========================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.input-group label {
+    color: #94a3b8;
+
+    font-size: 9px;
+
+    font-weight: 600;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border-radius: 10px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.08);
+
+    outline: none;
+
+    color: #e2e8f0;
+
+    background:
+        rgba(255,255,255,0.035);
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    transition: 0.25s;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #475569;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+
+    border-color:
+        rgba(56,189,248,0.55);
+
+    background:
+        rgba(56,189,248,0.035);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(56,189,248,0.06);
+}
+
+
+/* Readonly */
+
+.input-group input:read-only {
+
+    color: #64748b;
+
+    cursor: not-allowed;
+
+    background:
+        rgba(255,255,255,0.02);
+}
+
+
+/* Select */
+
+.input-group select {
+    cursor: pointer;
+}
+
+.input-group select option {
+    background: #0c1321;
+    color: white;
+}
+
+
+/* Textarea */
+
+.input-group textarea {
+    resize: vertical;
+
+    min-height: 130px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.form-actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding-top: 8px;
+}
+
+.cancel-button,
+.save-button {
+
+    padding: 13px 20px;
+
+    border-radius: 10px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+
+/* Cancel */
+
+.cancel-button {
+
+    color: #94a3b8;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.08);
+
+    background:
+        rgba(255,255,255,0.025);
+}
+
+.cancel-button:hover {
+
+    color: white;
+
+    background:
+        rgba(255,255,255,0.06);
+}
+
+
+/* Save */
+
+.save-button {
+
+    border: none;
+
+    color: #03131c;
+
+    background: #38bdf8;
+}
+
+.save-button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(56,189,248,0.22);
+}
+
+
+/* =========================
+   SUCCESS MESSAGE
+========================= */
+
+.success-message {
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    padding: 14px 20px;
+
+    border-radius: 11px;
+
+    color: #22c55e;
+
+    background:
+        rgba(12,25,19,0.95);
+
+    border:
+        1px solid
+        rgba(34,197,94,0.2);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 15px 35px
+        rgba(0,0,0,0.3);
+
+    transform:
+        translateY(100px);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: 0.35s;
+}
+
+.success-message.show {
+
+    transform:
+        translateY(0);
+
+    opacity: 1;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .profile-wrapper {
+        width: 94%;
+
+        margin-top: 35px;
+    }
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .cancel-button,
+    .save-button {
+        text-align: center;
+
+        width: 100%;
+    }
+}
+/* =====================================
+   DELETE ACCOUNT
+===================================== */
+
+.delete-account-button {
+
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 12px 18px;
+
+    border: 1px solid rgba(239, 68, 68, 0.35);
+
+    border-radius: 10px;
+
+    background: rgba(239, 68, 68, 0.08);
+
+    color: #ef4444;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+
+/* =====================================
+   DANGER ZONE
+===================================== */
+
+.danger-zone {
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(239, 68, 68, 0.08),
+            rgba(127, 29, 29, 0.04)
+        );
+
+    border:
+        1px solid
+        rgba(239, 68, 68, 0.18);
+
+}
+
+
+.danger-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.danger-icon {
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background:
+        rgba(239, 68, 68, 0.12);
+
+    font-size: 19px;
+
+}
+
+
+.danger-header h3 {
+
+    margin: 0;
+
+    color: #f1f5f9;
+
+    font-size: 14px;
+
+}
+
+
+.danger-header span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #64748b;
+
+    font-size: 9px;
+
+}
+
+
+.danger-description {
+
+    margin: 12px 0 18px;
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+
+}
+
+
+/* Delete Button */
+
+/* =====================================
+   DANGER ZONE
+===================================== */
+
+.danger-zone {
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(239, 68, 68, 0.08),
+            rgba(127, 29, 29, 0.04)
+        );
+
+    border:
+        1px solid
+        rgba(239, 68, 68, 0.18);
+
+}
+
+
+.danger-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.danger-icon {
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background:
+        rgba(239, 68, 68, 0.12);
+
+    font-size: 19px;
+
+}
+
+
+.danger-header h3 {
+
+    margin: 0;
+
+    color: #f1f5f9;
+
+    font-size: 14px;
+
+}
+
+
+.danger-header span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #64748b;
+
+    font-size: 9px;
+
+}
+
+
+.danger-description {
+
+    margin: 12px 0 18px;
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+
+}
+
+
+/* Delete Button */
+
+.delete-account-button {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 30%;
+
+    padding: 11px 16px;
+
+    border-radius: 10px;
+
+    border:
+        1px solid
+        rgba(68, 94, 239, 0.25);
+
+    background:
+        rgba(239, 68, 68, 0.08);
+
+    color: #7671f8;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        0.25s ease;
+
+}
+
+
+.delete-account-button:hover {
+
+    background:
+        rgba(239, 68, 68, 0.15);
+
+    border-color:
+        rgba(239, 68, 68, 0.45);
+
+    color: #ef4444;
+
+    transform:
+        translateY(-1px);
+
+}

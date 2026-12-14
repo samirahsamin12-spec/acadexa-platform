@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Find Teachers | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="teacher-list.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <a href="index.html"
+           class="brand">
+
+            🐱 Learn<span>Link</span>
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="student-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="search.html">
+                Search
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- Main -->
+
+    <main class="teacher-page">
+
+
+        <!-- Heading -->
+
+        <section class="page-heading">
+
+            <p>
+                LEARNLINK TEACHERS
+            </p>
+
+            <h1>
+                Find the Right Teacher
+            </h1>
+
+            <span>
+                Search teachers by subject,
+                location and teaching method.
+            </span>
+
+        </section>
+
+
+
+        <!-- Search -->
+
+        <section class="search-panel">
+
+
+            <div class="search-box">
+
+                <label>
+                    Search
+                </label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by name or subject...">
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label>
+                    Subject
+                </label>
+
+                <select id="subjectFilter">
+
+                    <option value="">
+                        All Subjects
+                    </option>
+
+                    <option>
+                        Mathematics
+                    </option>
+
+                    <option>
+                        Physics
+                    </option>
+
+                    <option>
+                        Chemistry
+                    </option>
+
+                    <option>
+                        Biology
+                    </option>
+
+                    <option>
+                        English
+                    </option>
+
+                    <option>
+                        ICT
+                    </option>
+
+                    <option>
+                        Programming
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label>
+                    Area
+                </label>
+
+                <input
+                    type="text"
+                    id="areaFilter"
+                    placeholder="e.g. Mirpur">
+
+            </div>
+
+
+            <button
+                id="clearButton"
+                class="clear-button">
+
+                Clear
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- Results -->
+
+        <div class="results-header">
+
+            <div>
+
+                <p>
+                    AVAILABLE TEACHERS
+                </p>
+
+                <h2 id="resultCount">
+                    0 Teachers
+                </h2>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Teacher Cards -->
+
+        <section
+            id="teacherContainer"
+            class="teacher-grid">
+
+        </section>
+
+
+
+        <!-- No Result -->
+
+        <section
+            id="noResults"
+            class="no-results">
+
+            <div>
+                🔎
+            </div>
+
+            <h2>
+                No teachers found
+            </h2>
+
+            <p>
+                Try changing your search or filters.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="teacher-list.js"></script>
+
+</body>
+
+</html>

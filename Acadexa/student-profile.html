@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="student-profile.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <a href="student-dashboard.html"
+           class="brand">
+
+            🐱 Learn<span>Link</span>
+
+        </a>
+
+        <div class="nav-links">
+
+            <a href="student-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="teacher-list.html">
+                Find Teachers
+            </a>
+
+            <a href="search.html">
+                Search
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main -->
+
+    <main class="profile-wrapper">
+
+        <div class="page-heading">
+
+            <p>
+                STUDENT PROFILE
+            </p>
+
+            <h1>
+                Build Your Learning Profile
+            </h1>
+
+            <span>
+                Tell teachers about yourself and
+                what you want to learn.
+            </span>
+
+        </div>
+
+
+        <form id="studentProfileForm"
+              class="profile-form">
+
+
+            <!-- Personal Information -->
+
+            <section class="form-section">
+
+                <div class="section-title">
+
+                    <span>01</span>
+
+                    <div>
+
+                        <h2>
+                            Personal Information
+                        </h2>
+
+                        <p>
+                            Basic information about you
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            readonly>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="01XXXXXXXXX"
+                            required>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Area
+                        </label>
+
+                        <input
+                            type="text"
+                            id="area"
+                            placeholder="e.g. Mirpur, Dhaka"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- Academic Information -->
+
+            <section class="form-section">
+
+                <div class="section-title">
+
+                    <span>02</span>
+
+                    <div>
+
+                        <h2>
+                            Academic Information
+                        </h2>
+
+                        <p>
+                            Tell us about your studies
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>
+                            Institution
+                        </label>
+
+                        <input
+                            type="text"
+                            id="institution"
+                            placeholder="School / College / University"
+                            required>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Class / Year
+                        </label>
+
+                        <input
+                            type="text"
+                            id="classYear"
+                            placeholder="e.g. Class 10 / 2nd Year"
+                            required>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Subject You Need Help With
+                        </label>
+
+                        <select id="subject"
+                                required>
+
+                            <option value="">
+                                Select Subject
+                            </option>
+
+                            <option>
+                                Mathematics
+                            </option>
+
+                            <option>
+                                Physics
+                            </option>
+
+                            <option>
+                                Chemistry
+                            </option>
+
+                            <option>
+                                Biology
+                            </option>
+
+                            <option>
+                                English
+                            </option>
+
+                            <option>
+                                ICT
+                            </option>
+
+                            <option>
+                                Programming
+                            </option>
+
+                            <option>
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Learning Method
+                        </label>
+
+                        <select id="learningMethod"
+                                required>
+
+                            <option value="">
+                                Select Method
+                            </option>
+
+                            <option>
+                                Online
+                            </option>
+
+                            <option>
+                                Offline
+                            </option>
+
+                            <option>
+                                Both
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- About -->
+
+            <section class="form-section">
+
+                <div class="section-title">
+
+                    <span>03</span>
+
+                    <div>
+
+                        <h2>
+                            About You
+                        </h2>
+
+                        <p>
+                            Help teachers understand you
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        About Me
+                    </label>
+
+                    <textarea
+                        id="about"
+                        rows="5"
+                        placeholder="Tell teachers about yourself, your goals, interests or what you need help with..."></textarea>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- Buttons -->
+
+            <div class="form-actions">
+
+                <a href="student-dashboard.html"
+                   class="cancel-button">
+
+                    Cancel
+
+                </a>
+
+
+                <button type="submit"
+                        class="save-button">
+
+                    Save Profile →
+
+                </button>
+                <button
+                        type="button"
+                        id="deleteAccountButton"
+                        class="delete-account-button">
+
+                        🗑️ Delete My Account
+
+            </button>
+
+            </div>
+
+
+        </form>
+
+    </main>
+
+
+    <div id="successMessage"
+         class="success-message">
+
+        ✓ Profile saved successfully!
+
+    </div>
+
+
+    <script src="student-profile.js"></script>
+    <script src="account-delete.js"></script>
+
+</body>
+
+</html>

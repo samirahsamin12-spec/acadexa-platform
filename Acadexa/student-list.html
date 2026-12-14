@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Find Students | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="student-list.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="brand">
+            🐱 Learn<span>Link</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="student-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="teacher-list.html">
+                Find Teachers
+            </a>
+
+            <a href="search.html">
+                Search
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main -->
+
+    <main class="student-page">
+
+        <!-- Heading -->
+
+        <section class="page-heading">
+
+            <p>
+                LEARNLINK STUDENTS
+            </p>
+
+            <h1>
+                Find Students
+            </h1>
+
+            <span>
+                Discover learners and connect around
+                study goals, subjects and locations.
+            </span>
+
+        </section>
+
+
+        <!-- Search -->
+
+        <section class="search-panel">
+
+            <div class="search-box">
+
+                <label>
+                    Search
+                </label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by name, subject or institution..."
+                >
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label>
+                    Subject
+                </label>
+
+                <input
+                    type="text"
+                    id="subjectFilter"
+                    placeholder="e.g. Mathematics"
+                >
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label>
+                    Area
+                </label>
+
+                <input
+                    type="text"
+                    id="areaFilter"
+                    placeholder="e.g. Mirpur"
+                >
+
+            </div>
+
+
+            <button
+                id="clearButton"
+                class="clear-button">
+
+                Clear
+
+            </button>
+
+        </section>
+
+
+        <!-- Results Header -->
+
+        <div class="results-header">
+
+            <div>
+
+                <p>
+                    AVAILABLE STUDENTS
+                </p>
+
+                <h2 id="resultCount">
+                    0 Students
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- Student Cards -->
+
+        <section
+            id="studentList"
+            class="student-grid">
+
+        </section>
+
+
+        <!-- No Results -->
+
+        <section
+            id="noResults"
+            class="no-results">
+
+            <div>
+                🔎
+            </div>
+
+            <h2>
+                No students found
+            </h2>
+
+            <p>
+                Try changing your search or filters.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="student-list.js"></script>
+
+</body>
+
+</html>
+
+

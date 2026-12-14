@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Poppins", sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #152935,
+        #698ea2
+    );
+}
+
+/* NAVBAR */
+
+.navbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 25px 60px;
+
+    background-color: #152935;
+}
+
+.logo {
+
+    color: white;
+
+    font-size: 32px;
+
+    font-weight: bold;
+}
+
+.logo span {
+
+    color: #e4a576;
+}
+
+.navbar ul {
+
+    display: flex;
+
+    list-style: none;
+
+    gap: 25px;
+}
+
+.navbar a {
+
+    color: white;
+
+    text-decoration: none;
+}
+
+/* FORM */
+
+.container {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 50px;
+}
+
+.student-card {
+
+    width: 700px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background-color: white;
+
+    box-shadow: 0 10px 30px rgba(
+        0,
+        0,
+        0,
+        0.2
+    );
+}
+
+.student-card h1 {
+
+    color: #152935;
+
+    margin-bottom: 10px;
+}
+
+.student-card p {
+
+    color: gray;
+
+    margin-bottom: 25px;
+}
+
+.student-card form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.student-card input,
+.student-card select,
+.student-card textarea {
+
+    padding: 15px;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 10px;
+}
+
+.student-card textarea {
+
+    min-height: 120px;
+}
+
+.student-card button {
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background-color: #e4a576;
+
+    cursor: pointer;
+}

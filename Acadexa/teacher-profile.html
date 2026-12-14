@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher Profile | LearnLink</title>
+
+    <link rel="stylesheet" href="teacher-profile.css">
+</head>
+
+<body>
+
+<div class="profile-page">
+
+    <!-- ================================
+         TOP HEADER
+    ================================= -->
+
+    <header class="profile-header">
+
+        <a href="teacher-dashboard.html" class="back-btn">
+            ← Dashboard
+        </a>
+
+        <div class="header-title">
+
+            <span>TEACHER PROFILE</span>
+
+            <h1>
+                Build Your Teaching Profile 👨‍🏫
+            </h1>
+
+            <p>
+                Create a professional profile so students can discover
+                you, learn about your expertise and contact you easily.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================================
+         PROFILE LAYOUT
+    ================================= -->
+
+    <main class="profile-layout">
+
+
+        <!-- =================================
+             LEFT PROFILE PREVIEW
+        ================================= -->
+
+        <aside class="profile-intro">
+
+            <div class="teacher-avatar">
+                👨‍🏫
+            </div>
+
+            <h2 id="previewName">
+                Teacher
+            </h2>
+
+            <p id="previewEmail">
+                Email not available
+            </p>
+
+            <div class="profile-status">
+                ● Active Teacher
+            </div>
+
+
+            <!-- PROFILE COMPLETION -->
+
+            <div class="completion-box">
+
+                <div class="completion-top">
+
+                    <span>
+                        Profile Completion
+                    </span>
+
+                    <strong id="completionPercent">
+                        0%
+                    </strong>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        id="completionBar"
+                        class="progress-fill">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK INFO -->
+
+            <div class="preview-info">
+
+                <div>
+
+                    <span>🎓</span>
+
+                    <div>
+                        <small>Institution</small>
+
+                        <strong id="previewInstitution">
+                            Not added
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <span>📚</span>
+
+                    <div>
+                        <small>Subject</small>
+
+                        <strong id="previewSubject">
+                            Not added
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <span>📍</span>
+
+                    <div>
+                        <small>Location</small>
+
+                        <strong id="previewArea">
+                            Not added
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <span>⏳</span>
+
+                    <div>
+                        <small>Experience</small>
+
+                        <strong id="previewExperience">
+                            Not added
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE TIPS -->
+
+            <div class="profile-tips">
+
+                <h3>
+                    ✨ Make your profile better
+                </h3>
+
+                <div>
+                    ✓ Add your teaching subjects
+                </div>
+
+                <div>
+                    ✓ Mention your experience
+                </div>
+
+                <div>
+                    ✓ Add your teaching area
+                </div>
+
+                <div>
+                    ✓ Add WhatsApp number
+                </div>
+
+                <div>
+                    ✓ Write a short introduction
+                </div>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =================================
+             RIGHT FORM
+        ================================= -->
+
+        <section class="profile-form-card">
+
+
+            <div class="form-heading">
+
+                <div>
+
+                    <span>
+                        PERSONAL & TEACHING INFORMATION
+                    </span>
+
+                    <h2>
+                        Teacher Information
+                    </h2>
+
+                    <p>
+                        Complete your information to help students
+                        understand your teaching profile.
+                    </p>
+
+                </div>
+
+                <div class="form-icon">
+                    👨‍🏫
+                </div>
+
+            </div>
+
+
+
+            <!-- =============================
+                 FORM
+            ============================== -->
+
+            <form id="teacherProfileForm">
+
+
+                <!-- BASIC INFORMATION -->
+
+                <div class="section-title">
+
+
+                    <div>
+                        <h3>Basic Information</h3>
+
+                        <p>
+                            Your basic account information
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- NAME -->
+
+                    <div class="input-group">
+
+                        <label for="teacherName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="teacherName"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="input-group">
+
+                        <label for="teacherEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="teacherEmail"
+                            readonly>
+
+                        <small class="field-note">
+                            Email cannot be changed.
+                        </small>
+
+                    </div>
+
+
+                    <!-- TEACHER TYPE -->
+
+                    <div class="input-group">
+
+                        <label for="teacherType">
+                            Teacher Type
+                        </label>
+
+                        <select
+                            id="teacherType"
+                            required>
+
+                            <option value="">
+                                Select teacher type
+                            </option>
+
+                            <option value="Professional Teacher">
+                                Professional Teacher
+                            </option>
+
+                            <option value="Student Tutor">
+                                Student Tutor
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- EXPERIENCE -->
+
+                    <div class="input-group">
+
+                        <label for="experience">
+                            Teaching Experience
+                        </label>
+
+                        <input
+                            type="text"
+                            id="experience"
+                            placeholder="Example: 3 years">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =============================
+                     TEACHING INFORMATION
+                ============================== -->
+
+                <div class="section-title">
+
+                    
+                    <div>
+
+                        <h3>
+                            Teaching Information
+                        </h3>
+
+                        <p>
+                            Tell students what and where you teach
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- INSTITUTION -->
+
+                    <div class="input-group">
+
+                        <label for="institution">
+                            Institution
+                        </label>
+
+                        <input
+                            type="text"
+                            id="institution"
+                            placeholder="School / College / University">
+
+                    </div>
+
+
+                    <!-- SUBJECT -->
+
+                    <div class="input-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            placeholder="Example: Mathematics">
+
+                    </div>
+
+
+                    <!-- AREA -->
+
+                    <div class="input-group">
+
+                        <label for="area">
+                            Teaching Area
+                        </label>
+
+                        <input
+                            type="text"
+                            id="area"
+                            placeholder="Example: Mirpur">
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="input-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="01XXXXXXXXX">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =============================
+                     CONTACT INFORMATION
+                ============================== -->
+
+                <div class="section-title">
+
+                    
+
+                    <div>
+
+                        <h3>
+                            Contact Information
+                        </h3>
+
+                        <p>
+                            Help students contact you
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- WHATSAPP -->
+
+                    <div class="input-group">
+
+                        <label for="whatsapp">
+                            WhatsApp
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="whatsapp"
+                            placeholder="WhatsApp number">
+
+                    </div>
+
+
+                    <!-- TELEGRAM -->
+
+                    <div class="input-group">
+
+                        <label for="telegram">
+                            Telegram
+                        </label>
+
+                        <input
+                            type="text"
+                            id="telegram"
+                            placeholder="@username">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =============================
+                     ABOUT
+                ============================== -->
+
+                <div class="section-title">
+
+                    
+
+                    <div>
+
+                        <h3>
+                            About You
+                        </h3>
+
+                        <p>
+                            Introduce yourself to students
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group full">
+
+                    <label for="about">
+                        About Me
+                    </label>
+
+                    <textarea
+                        id="about"
+                        rows="6"
+                        placeholder="Tell students about yourself, your teaching style, experience and what makes your classes special...">
+                    </textarea>
+
+                </div>
+
+
+
+                <!-- =============================
+                     ACTIONS
+                ============================== -->
+
+                <div class="form-actions">
+
+                    <a
+                        href="teacher-dashboard.html"
+                        class="cancel-btn">
+
+                        Cancel
+
+                    </a>
+
+
+                    <button
+                        type="submit"
+                        class="save-btn">
+
+                        Save Teacher Profile
+                        ✓
+
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+</div>
+<div class="danger-zone">
+
+    <div>
+        <span class="danger-label">DANGER ZONE</span>
+
+        <h3>Delete Teacher Account</h3>
+
+        <p>
+            Permanently delete your LearnLink teacher account
+            and profile information.
+        </p>
+    </div>
+
+    <button
+        type="button"
+        id="deleteAccountBtn"
+        class="delete-account-btn">
+
+        🗑 Delete Account
+    </button>
+
+</div>
+
+<script src="teacher-profile.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>My Profile | LearnLink</title>
+
+    <link
+        rel="stylesheet"
+        href="skill-profile.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar">
+
+
+        <a
+            href="index.html"
+            class="brand"
+        >
+
+            🐱 Learn<span>Link</span>
+
+        </a>
+
+
+        <!-- Mini Profile -->
+
+        <div class="profile-mini">
+
+            <div class="avatar">
+                💡
+            </div>
+
+            <div>
+
+                <strong id="sidebarName">
+                    Skill Learner
+                </strong>
+
+                <span>
+                    Skill Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+
+            <a href="skill-dashboard.html">
+
+                <span>⌂</span>
+
+                Dashboard
+
+            </a>
+
+
+            <a
+                href="skill-profile.html"
+                class="active"
+            >
+
+                <span>👤</span>
+
+                My Profile
+
+            </a>
+
+
+            <a href="skill-list.html">
+
+                <span>💡</span>
+
+                Find Skills
+
+            </a>
+
+
+            <a href="student-list.html">
+
+                <span>🎓</span>
+
+                Find Students
+
+            </a>
+
+
+            <a href="search.html">
+
+                <span>🔎</span>
+
+                Search
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- Bottom -->
+
+        <div class="sidebar-bottom">
+
+
+            <a href="index.html">
+
+                ← Back to Website
+
+            </a>
+
+
+            <button id="logoutButton">
+
+                ⇥ Logout
+
+            </button>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =====================================
+         MAIN
+    ====================================== -->
+
+    <main class="main">
+
+
+        <!-- Topbar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <p class="eyebrow">
+                    SKILL PROFILE
+                </p>
+
+                <h1>
+                    My Profile
+                </h1>
+
+            </div>
+
+
+            <div class="top-avatar">
+                💡
+            </div>
+
+        </header>
+
+
+
+        <!-- =====================================
+             PROFILE CARD
+        ====================================== -->
+
+        <section class="profile-card">
+
+
+            <!-- Profile Header -->
+
+            <div class="profile-header">
+
+
+                <div class="profile-avatar">
+                    💡
+                </div>
+
+
+                <div>
+
+                    <p class="card-label">
+                        YOUR ACCOUNT
+                    </p>
+
+                    <h2 id="profileName">
+                        Skill Learner
+                    </h2>
+
+                    <span id="profileEmail">
+                        Email
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================
+                 FORM
+            ================================== -->
+
+            <form id="skillProfileForm">
+
+
+                <!-- Name -->
+
+                <div class="form-group">
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nameInput"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label>
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="emailInput"
+                        readonly
+                    >
+
+                </div>
+
+
+
+                <!-- Institution -->
+
+                <div class="form-group">
+
+                    <label>
+                        Institution
+                    </label>
+
+                    <input
+                        type="text"
+                        id="institutionInput"
+                        placeholder="e.g. Daffodil International University"
+                    >
+
+                </div>
+
+
+
+                <!-- Area -->
+
+                <div class="form-group">
+
+                    <label>
+                        Area
+                    </label>
+
+                    <input
+                        type="text"
+                        id="areaInput"
+                        placeholder="e.g. Mirpur"
+                    >
+
+                </div>
+
+
+
+                <!-- Skill to Learn -->
+
+                <div class="form-group">
+
+                    <label>
+                        Skill I Want to Learn
+                    </label>
+
+                    <input
+                        type="text"
+                        id="learnSkillInput"
+                        placeholder="e.g. Graphic Design"
+                    >
+
+                </div>
+
+
+
+                <!-- Skill to Teach -->
+
+                <div class="form-group">
+
+                    <label>
+                        Skill I Can Teach
+                    </label>
+
+                    <input
+                        type="text"
+                        id="teachSkillInput"
+                        placeholder="e.g. Video Editing"
+                    >
+
+                </div>
+
+
+
+                <!-- Experience -->
+
+                <div class="form-group">
+
+                    <label>
+                        Experience Level
+                    </label>
+
+                    <select id="experienceInput">
+
+                        <option value="">
+                            Select experience
+                        </option>
+
+                        <option value="Beginner">
+                            Beginner
+                        </option>
+
+                        <option value="Intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="Advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- About -->
+
+                <div class="form-group full">
+
+                    <label>
+                        About Me
+                    </label>
+
+                    <textarea
+                        id="aboutInput"
+                        rows="4"
+                        placeholder="Tell others about yourself and your learning goals..."
+                    ></textarea>
+
+                </div>
+
+
+
+                <!-- Buttons -->
+
+                <div class="profile-actions">
+
+
+                    <a
+                        href="skill-dashboard.html"
+                        class="cancel-button"
+                    >
+
+                        Cancel
+
+                    </a>
+
+
+                    <button
+                        type="submit"
+                        class="save-button"
+                    >
+
+                        Save Profile →
+
+                    </button>
+
+
+                </div>
+
+
+            </form>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             DANGER ZONE
+        ====================================== -->
+
+        <section class="danger-zone">
+
+
+            <div class="danger-header">
+
+
+                <div class="danger-icon">
+                    🗑️
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Delete Account
+                    </h3>
+
+                    <span>
+                        Permanently remove your LearnLink account
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+            <p class="danger-description">
+
+                Deleting your account will permanently
+                remove your profile and account information.
+
+            </p>
+
+
+            <button
+                type="button"
+                id="deleteAccountButton"
+                class="delete-account-button"
+            >
+
+                🗑️ Delete My Account
+
+            </button>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="skill-profile.js"></script>
+
+    <script src="account-delete.js"></script>
+
+
+</body>
+
+</html>

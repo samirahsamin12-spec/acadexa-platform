@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="student-dashboard.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <a href="index.html" class="brand">
+            🐱 Learn<span>Link</span>
+        </a>
+
+
+        <div class="profile-mini">
+
+            <div class="avatar">
+                🎓
+            </div>
+
+            <div>
+
+                <strong id="sidebarName">
+                    Student
+                </strong>
+
+                <span>
+                    Student Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="student-dashboard.html"
+               class="active">
+
+                <span>⌂</span>
+                Dashboard
+
+            </a>
+
+
+            <a href="student-profile.html">
+
+                <span>👤</span>
+                My Profile
+
+            </a>
+
+
+            <a href="teacher-list.html">
+
+                <span>👨‍🏫</span>
+                Find Teachers
+
+            </a>
+
+
+            <a href="student-list.html">
+
+                <span>🎓</span>
+                Find Students
+
+            </a>
+
+
+            <a href="search.html">
+
+                <span>🔎</span>
+                Search
+
+            </a>
+            <a href="exchange-requests.html">
+
+                <span>🔄</span>
+
+                Exchange Requests
+
+            <span
+                id="exchangeRequestBadge"
+                class="request-badge"
+                style="display: none;">
+
+                0
+
+            </span>
+
+        </a>
+
+         </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html">
+                ← Back to Website
+            </a>
+
+            <button id="logoutButton">
+                ⇥ Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- Main -->
+
+    <main class="main">
+
+
+        <!-- Topbar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <p class="eyebrow">
+                    STUDENT DASHBOARD
+                </p>
+
+                <h1 id="welcomeTitle">
+                    Welcome back!
+                </h1>
+
+            </div>
+
+
+            <div class="top-actions">
+
+                <button class="notification">
+                    🔔
+                    <span></span>
+                </button>
+
+
+                <div class="top-avatar">
+                    🎓
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- Welcome Card -->
+
+        <section class="welcome-card">
+
+            <div>
+
+                <p>
+                    YOUR LEARNING JOURNEY
+                </p>
+
+                <h2>
+                    Learn something new today.
+                </h2>
+
+                <span>
+                    Find the right teacher, connect
+                    with other students and grow
+                    your skills with LearnLink.
+                </span>
+
+            </div>
+
+
+            <a href="teacher-list.html"
+               class="primary-button">
+
+                Find a Teacher →
+
+            </a>
+
+        </section>
+
+
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    👨‍🏫
+                </div>
+
+                <div>
+
+                    <span>
+                        Teachers
+                    </span>
+
+                    <strong id="teacherCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🎓
+                </div>
+
+                <div>
+
+                    <span>
+                        Students
+                    </span>
+
+                    <strong id="studentCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    📚
+                </div>
+
+                <div>
+
+                    <span>
+                        My Subject
+                    </span>
+
+                    <strong id="subjectName">
+                        Not Set
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    ✓
+                </div>
+
+                <div>
+
+                    <span>
+                        Profile
+                    </span>
+
+                    <strong id="profileStatus">
+                        Incomplete
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- Main Grid -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- Find Teachers -->
+
+            <div class="dashboard-card large-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <p class="card-label">
+                            RECOMMENDED
+                        </p>
+
+                        <h2>
+                            Find Your Teacher
+                        </h2>
+
+                    </div>
+
+                    <a href="teacher-list.html">
+                        View All →
+                    </a>
+
+                </div>
+
+
+                <div class="teacher-preview">
+
+                    <div class="teacher-icon">
+                        👨‍🏫
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Explore Teachers
+                        </h3>
+
+                        <p>
+                            Search teachers by subject,
+                            area, experience and teaching
+                            method.
+                        </p>
+
+                    </div>
+
+                    <a href="teacher-list.html"
+                       class="small-button">
+
+                        Explore
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Profile -->
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <p class="card-label">
+                            YOUR ACCOUNT
+                        </p>
+
+                        <h2>
+                            My Profile
+                        </h2>
+
+                    </div>
+
+                    <span>
+                        👤
+                    </span>
+
+                </div>
+
+
+                <p class="card-description">
+
+                    Complete your profile so teachers
+                    can understand what you need.
+
+                </p>
+
+
+                <a href="student-profile.html"
+                   class="outline-button">
+
+                    Complete Profile
+
+                </a>
+
+            </div>
+
+
+
+            <!-- Skill Exchange -->
+
+            <div class="dashboard-card large-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <p class="card-label">
+                            LEARN TOGETHER
+                        </p>
+
+                        <h2>
+                            Skill Exchange
+                        </h2>
+
+                    </div>
+
+                    <span>
+                        💡
+                    </span>
+
+                </div>
+
+
+                <p class="card-description">
+
+                    Exchange knowledge and skills
+                    with other students.
+
+                </p>
+
+
+                <a href="skill-list.html"
+                   class="primary-button">
+
+                    Explore Skills →
+
+                </a>
+
+            </div>
+            <!-- Student Requests -->
+
+            <div class="dashboard-card large-card">
+
+                <div class="card-header">
+
+        <div>
+
+            <p class="card-label">
+                TEACHER CONNECTIONS
+            </p>
+
+            <h2>
+                My Requests
+            </h2>
+
+        </div>
+
+        <span>
+            📩
+        </span>
+
+    </div>
+
+
+            <div id="studentRequestsList">
+
+            <div class="empty-state">
+
+            <div class="empty-icon">
+                📩
+            </div>
+
+            <h3>
+                No requests yet
+            </h3>
+
+            <p>
+                Your teacher requests
+                will appear here.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+            <!-- Quick Actions -->
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <p class="card-label">
+                            QUICK ACCESS
+                        </p>
+
+                        <h2>
+                            Quick Actions
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+
+                    <a href="teacher-list.html">
+
+                        👨‍🏫
+                        <span>
+                            Find Teacher
+                        </span>
+
+                    </a>
+
+
+                    <a href="student-profile.html">
+
+                        👤
+                        <span>
+                            Edit Profile
+                        </span>
+
+                    </a>
+
+
+                    <a href="search.html">
+
+                        🔎
+                        <span>
+                            Search
+                        </span>
+
+                    </a>
+
+
+                    <a href="skill-list.html">
+
+                        💡
+                        <span>
+                            Skills
+                        </span>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="student-dashboard.js"></script>
+
+    <script src="exchange-requests-badge.js"></script>
+
+</body>
+
+</html>

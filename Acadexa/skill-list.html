@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Find Skill Partners | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="skill-list.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="brand">
+            🐱 Learn<span>Link</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="skill-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="skill-profile.html">
+                My Profile
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main class="skill-page">
+
+
+        <!-- HEADING -->
+
+        <section class="page-heading">
+
+            <p>
+                LEARNLINK SKILL EXCHANGE
+            </p>
+
+            <h1>
+                Find Your Skill Partner
+            </h1>
+
+            <span>
+                Discover students who can teach
+                what you want to learn and learn
+                what you can teach.
+            </span>
+
+        </section>
+
+
+        <!-- SEARCH -->
+
+        <section class="search-panel">
+
+            <div class="search-box">
+
+                <label>
+                    Search
+                </label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search name or skill...">
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label>
+                    Skill
+                </label>
+
+                <input
+                    type="text"
+                    id="skillFilter"
+                    placeholder="e.g. Programming">
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label>
+                    Area
+                </label>
+
+                <input
+                    type="text"
+                    id="areaFilter"
+                    placeholder="e.g. Mirpur">
+
+            </div>
+
+
+            <button
+                id="clearButton"
+                class="clear-button">
+
+                Clear
+
+            </button>
+
+        </section>
+
+
+        <!-- RESULT HEADER -->
+
+        <div class="results-header">
+
+            <div>
+
+                <p>
+                    AVAILABLE SKILL PARTNERS
+                </p>
+
+                <h2 id="resultCount">
+                    0 Skill Partners
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- SKILL LIST -->
+
+        <section
+            id="skillContainer"
+            class="skill-grid">
+
+        </section>
+
+
+        <!-- NO RESULTS -->
+
+        <section
+            id="noResults"
+            class="no-results">
+
+            <div>
+                🔎
+            </div>
+
+            <h2>
+                No skill partners found
+            </h2>
+
+            <p>
+                Try changing your search or filters.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="skill-list.js"></script>
+
+</body>
+
+</html>

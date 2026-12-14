@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Offer Your Skill | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="skill-exchange.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <a href="index.html"
+           class="brand">
+
+            🐱 Learn<span>Link</span>
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="student-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="skill-list.html">
+                Skill Exchange
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="exchange-page">
+
+
+        <section class="exchange-header">
+
+            <p>
+                SKILL EXCHANGE
+            </p>
+
+            <h1>
+                Share What You Know.
+                <span>Learn Something New.</span>
+            </h1>
+
+            <p class="subtitle">
+
+                Offer your skill to the LearnLink
+                community and find someone who
+                can teach you something new.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             FORM
+        ========================== -->
+
+        <form
+            id="skillExchangeForm"
+            class="exchange-form">
+
+
+            <!-- I CAN TEACH -->
+
+            <div class="form-group">
+
+                <label for="skillOffer">
+
+                    What can you teach?
+
+                </label>
+
+                <input
+                    type="text"
+                    id="skillOffer"
+                    placeholder="e.g. Python, Photoshop, English"
+                    required>
+
+                <small>
+
+                    Write the skill you are confident
+                    enough to teach.
+
+                </small>
+
+            </div>
+
+
+
+            <!-- WANT TO LEARN -->
+
+            <div class="form-group">
+
+                <label for="skillWant">
+
+                    What do you want to learn?
+
+                </label>
+
+                <input
+                    type="text"
+                    id="skillWant"
+                    placeholder="e.g. Graphic Design, JavaScript"
+                    required>
+
+            </div>
+
+
+
+            <!-- CATEGORY -->
+
+            <div class="form-group">
+
+                <label for="skillCategory">
+
+                    Skill Category
+
+                </label>
+
+                <select
+                    id="skillCategory"
+                    required>
+
+                    <option value="">
+                        Select Category
+                    </option>
+
+                    <option value="Programming">
+                        Programming
+                    </option>
+
+                    <option value="Design">
+                        Design
+                    </option>
+
+                    <option value="Language">
+                        Language
+                    </option>
+
+                    <option value="Academic">
+                        Academic
+                    </option>
+
+                    <option value="Creative">
+                        Creative
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- ABOUT -->
+
+            <div class="form-group">
+
+                <label for="skillAbout">
+
+                    Tell people about your skill
+
+                </label>
+
+                <textarea
+                    id="skillAbout"
+                    rows="5"
+                    placeholder="Example: I can teach Python from beginner to intermediate level..."
+                    required></textarea>
+
+            </div>
+
+
+
+            <!-- SUBMIT -->
+
+            <button
+                type="submit"
+                class="publish-button">
+
+                Publish Skill Exchange →
+
+            </button>
+
+
+            <!-- SUCCESS -->
+
+            <div
+                id="successMessage"
+                class="success-message">
+
+                ✓ Your skill exchange has been published!
+
+            </div>
+
+
+        </form>
+
+
+    </main>
+
+
+
+    <script src="skill-exchange.js"></script>
+
+</body>
+
+</html>

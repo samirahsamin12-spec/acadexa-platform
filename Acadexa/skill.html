@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Skill Profile | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="skill.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<aside class="sidebar">
+
+    <a href="index.html" class="logo">
+        🐱 Learn<span>Link</span>
+    </a>
+
+
+    <div class="profile-mini">
+
+        <div class="mini-avatar" id="miniAvatar">
+            S
+        </div>
+
+        <div>
+
+            <strong id="miniName">
+                Skill Learner
+            </strong>
+
+            <small>
+                Skill Partner
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <a href="skill-dashboard.html">
+            <span>⌂</span>
+            Overview
+        </a>
+
+        <a href="skill.html" class="active">
+            <span>👤</span>
+            My Profile
+        </a>
+
+        <a href="skill-list.html">
+            <span>🔎</span>
+            Find Skill Partners
+        </a>
+
+        <a href="exchange-requests.html">
+            <span>🔄</span>
+            Exchange Requests
+        </a>
+
+        <a href="#">
+            <span>💬</span>
+            Messages
+        </a>
+
+        <a href="#">
+            <span>🔔</span>
+            Notifications
+        </a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <button id="logoutBtn">
+            ↪ Logout
+        </button>
+
+    </div>
+
+</aside>
+
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main class="main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+        <div>
+
+            <p class="eyebrow">
+                SKILL EXCHANGE
+            </p>
+
+            <h1>
+                My Profile
+            </h1>
+
+        </div>
+
+
+        <div class="top-actions">
+
+            <button id="themeBtn"
+                    class="icon-btn">
+                🌙
+            </button>
+
+            <div class="top-user">
+
+                <div class="top-avatar"
+                     id="topAvatar">
+                    S
+                </div>
+
+                <div>
+
+                    <strong id="topName">
+                        Skill Learner
+                    </strong>
+
+                    <small>
+                        Skill Partner
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         PROFILE HERO
+    ========================= -->
+
+    <section class="profile-hero">
+
+        <div class="big-avatar"
+             id="bigAvatar">
+
+            S
+
+        </div>
+
+
+        <div class="profile-intro">
+
+            <span class="profile-badge">
+                ⚡ SKILL PARTNER
+            </span>
+
+            <h2 id="profileName">
+                Skill Learner
+            </h2>
+
+            <p id="profileEmail">
+                your@email.com
+            </p>
+
+            <div class="profile-location">
+                📍 <span id="profileArea">
+                    Location not added
+                </span>
+            </div>
+
+        </div>
+
+
+        <a href="skill-dashboard.html"
+           class="back-btn">
+
+            ← Dashboard
+
+        </a>
+
+    </section>
+
+
+
+    <!-- =========================
+         PROFILE FORM
+    ========================= -->
+
+    <section class="profile-layout">
+
+
+        <!-- LEFT -->
+
+        <div class="profile-main-card">
+
+            <div class="card-title">
+
+                <div>
+
+                    <span>
+                        PROFILE INFORMATION
+                    </span>
+
+                    <h2>
+                        Tell others about yourself
+                    </h2>
+
+                </div>
+
+                <div class="title-icon">
+                    👤
+                </div>
+
+            </div>
+
+
+            <form id="skillProfileForm">
+
+
+                <!-- PERSONAL -->
+
+                <div class="section-label">
+
+                    <span>01</span>
+
+                    <div>
+
+                        <strong>
+                            Personal Information
+                        </strong>
+
+                        <small>
+                            Basic information about you
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="field">
+
+                        <label>
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Your full name"
+                            readonly>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Your email"
+                            readonly>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Institution
+                        </label>
+
+                        <input
+                            type="text"
+                            id="institution"
+                            placeholder="University / College">
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Experience Level
+                        </label>
+
+                        <select id="level">
+
+                            <option value="">
+                                Select level
+                            </option>
+
+                            <option value="Beginner">
+                                Beginner
+                            </option>
+
+                            <option value="Intermediate">
+                                Intermediate
+                            </option>
+
+                            <option value="Advanced">
+                                Advanced
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="area"
+                            placeholder="e.g. Mirpur, Dhaka">
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="phone"
+                            placeholder="01XXXXXXXXX">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SKILLS -->
+
+                <div class="section-label skill-section">
+
+                    <span>02</span>
+
+                    <div>
+
+                        <strong>
+                            Skill Exchange
+                        </strong>
+
+                        <small>
+                            What can you teach and learn?
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skill-box-grid">
+
+
+                    <div class="skill-box teach-box">
+
+                        <div class="skill-box-icon">
+                            💡
+                        </div>
+
+                        <label>
+                            Skills I Can Teach
+                        </label>
+
+                        <p>
+                            Separate multiple skills with commas
+                        </p>
+
+                        <input
+                            type="text"
+                            id="skillsTeach"
+                            placeholder="e.g. Photoshop, Python, Drawing">
+
+                    </div>
+
+
+                    <div class="skill-box learn-box">
+
+                        <div class="skill-box-icon">
+                            📚
+                        </div>
+
+                        <label>
+                            Skills I Want to Learn
+                        </label>
+
+                        <p>
+                            Separate multiple skills with commas
+                        </p>
+
+                        <input
+                            type="text"
+                            id="skillsLearn"
+                            placeholder="e.g. Animation, UI Design">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ABOUT -->
+
+                <div class="section-label">
+
+                    <span>03</span>
+
+                    <div>
+
+                        <strong>
+                            About Me
+                        </strong>
+
+                        <small>
+                            Introduce yourself to other learners
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="field full-field">
+
+                    <label>
+                        About You
+                    </label>
+
+                    <textarea
+                        id="about"
+                        rows="5"
+                        placeholder="Tell other skill partners about yourself, your interests and what you enjoy learning..."></textarea>
+
+                </div>
+
+
+
+                <!-- CONTACT -->
+
+                <div class="section-label">
+
+                    <span>04</span>
+
+                    <div>
+
+                        <strong>
+                            Contact & Social
+                        </strong>
+
+                        <small>
+                            Optional ways to connect
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="field">
+
+                        <label>
+                            WhatsApp
+                        </label>
+
+                        <input
+                            type="text"
+                            id="whatsapp"
+                            placeholder="WhatsApp number">
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>
+                            Telegram
+                        </label>
+
+                        <input
+                            type="text"
+                            id="telegram"
+                            placeholder="@username">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- BUTTONS -->
+
+                <div class="form-actions">
+
+                    <a href="skill-dashboard.html"
+                       class="cancel-btn">
+
+                        Cancel
+
+                    </a>
+
+
+                    <button
+                        type="button"
+                        id="deleteBtn"
+                        class="delete-btn">
+
+                        🗑️ Delete Account
+
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        class="save-btn">
+
+                        Save Profile
+                        →
+
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </div>
+
+
+
+        <!-- RIGHT -->
+
+        <aside class="profile-side">
+
+
+            <!-- PROFILE STATUS -->
+
+            <div class="side-card">
+
+                <div class="side-card-header">
+
+                    <h3>
+                        Profile Strength
+                    </h3>
+
+                    <span id="completionText">
+                        0%
+                    </span>
+
+                </div>
+
+
+                <div class="progress">
+
+                    <div id="progressBar">
+                    </div>
+
+                </div>
+
+
+                <p>
+                    Complete your profile to help
+                    other learners find you.
+                </p>
+
+            </div>
+
+
+
+            <!-- SKILL PREVIEW -->
+
+            <div class="side-card">
+
+                <div class="side-card-header">
+
+                    <h3>
+                        Your Skills
+                    </h3>
+
+                    <span>
+                        ⚡
+                    </span>
+
+                </div>
+
+
+                <div class="preview-section">
+
+                    <small>
+                        💡 CAN TEACH
+                    </small>
+
+                    <div id="teachPreview"
+                         class="skill-tags">
+
+                        <span>
+                            No skills added
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="preview-section">
+
+                    <small>
+                        📚 WANT TO LEARN
+                    </small>
+
+                    <div id="learnPreview"
+                         class="skill-tags">
+
+                        <span>
+                            No skills added
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TIP -->
+
+            <div class="tip-card">
+
+                <div>
+                    💡
+                </div>
+
+                <div>
+
+                    <strong>
+                        Profile Tip
+                    </strong>
+
+                    <p>
+                        Add clear skills and a short
+                        introduction so people can
+                        find the right exchange match.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+    </section>
+
+
+</main>
+
+
+
+<script src="skill.js"></script>
+
+</body>
+
+</html>

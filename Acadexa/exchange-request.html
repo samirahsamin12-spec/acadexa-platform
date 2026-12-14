@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Skill Exchange Request | LearnLink</title>
+
+    <link rel="stylesheet"
+          href="exchange-request.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <a href="index.html"
+           class="brand">
+
+            🐱 Learn<span>Link</span>
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="skill-list.html">
+                Skill Exchange
+            </a>
+
+            <a href="student-dashboard.html">
+                Dashboard
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- PAGE -->
+
+    <main class="request-page">
+
+
+        <section class="request-header">
+
+            <p>
+                SKILL EXCHANGE
+            </p>
+
+            <h1>
+                Start a Skill Exchange
+            </h1>
+
+            <span>
+                Connect with another learner and
+                exchange knowledge together.
+            </span>
+
+        </section>
+
+
+
+        <!-- SELECTED USER -->
+
+        <section class="selected-user">
+
+            <div class="user-avatar">
+                👤
+            </div>
+
+
+            <div>
+
+                <small>
+                    YOU ARE REQUESTING AN EXCHANGE WITH
+                </small>
+
+                <h2 id="targetUserName">
+                    LearnLink Member
+                </h2>
+
+                <p id="targetUserSkill">
+                    Skill
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- REQUEST FORM -->
+
+        <form
+            id="exchangeRequestForm"
+            class="request-form">
+
+
+            <div class="form-group">
+
+                <label for="yourSkill">
+
+                    What can you offer?
+
+                </label>
+
+                <input
+                    type="text"
+                    id="yourSkill"
+                    placeholder="Example: Python"
+                    required>
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="yourMessage">
+
+                    Message
+
+                </label>
+
+                <textarea
+                    id="yourMessage"
+                    rows="6"
+                    placeholder="Introduce yourself and explain what you would like to learn..."
+                    required></textarea>
+
+            </div>
+
+
+
+            <button
+                type="submit"
+                class="send-button">
+
+                Send Exchange Request →
+
+            </button>
+
+
+            <div
+                id="requestSuccess"
+                class="success-message">
+
+                ✓ Exchange request sent successfully!
+
+            </div>
+
+
+        </form>
+
+
+    </main>
+
+
+
+    <script src="exchange-request.js"></script>
+
+</body>
+
+</html>
